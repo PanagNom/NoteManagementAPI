@@ -362,4 +362,15 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 
-appsettings.development.json
+
+# Local secrets and runtime output (keep safe committed appsettings templates)
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+logs/
+*.key
+*.pem
+*.p12
